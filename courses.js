@@ -1,0 +1,1 @@
+window.ZF_COURSES=[{name:'Başlangıç Adası',icon:'🌴',description:'Geniş platformlar ve kolay engeller.'},{name:'Dönen Tuzaklar',icon:'⚙️',description:'Hareketli engellerden kaç.'},{name:'Gökyüzü Yolu',icon:'☁️',description:'Dar platformlarda dengeni koru.'}];
